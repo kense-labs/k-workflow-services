@@ -1,6 +1,6 @@
 # k-workflow-services
 
-K0957 · 服务容器编排 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0957 · 服务容器编排 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 CI 服务容器（sidecar）编排规划器，校验镜像非空、暴露端口范围（1..65535）、健康检查超时与边车数量上限。
 
@@ -11,7 +11,7 @@ CI 服务容器（sidecar）编排规划器，校验镜像非空、暴露端口�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import workflow_services;`：
 
 ```sh
-k add kense-labs/k-workflow-services --version "^0.1.0"
+k add kense-labs/k-workflow-services --version "^0.1.1"
 k lock
 k audit
 ```
