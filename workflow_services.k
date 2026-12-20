@@ -1,7 +1,7 @@
 namespace workflow_services;
 
 import std;
-import .internal.core;
+import .internal.workflow_services_core;
 
 struct ServicePlan {
     ok:             bool = false,
@@ -17,7 +17,7 @@ fn services_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn plan_services(image: const u8[:], port: i64, health_timeout: i64, cur_services: i64, max_services: i64) -> ServicePlan {
-    if image.len == 0 || !core::valid_port(port) || health_timeout <= 0 || cur_services < 0 || max_services <= 0 {
+    if image.len == 0 || !workflow_services_core::valid_port(port) || health_timeout <= 0 || cur_services < 0 || max_services <= 0 {
         return ServicePlan { ok: false, rc: 1, services_after: cur_services };
     }
     if cur_services >= max_services {
