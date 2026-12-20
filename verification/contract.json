@@ -1,0 +1,8 @@
+{
+  "scope": "CI 服务容器（sidecar）编排规划器，校验镜像非空、暴露端口范围（1..65535）、健康检查超时与边车数量上限。",
+  "domain": "服务镜像、端口范围、已有边车数与上限共 32 组编排校验。",
+  "mutant": [
+    "    if cur_services >= max_services {",
+    "    if cur_services > max_services {"
+  ]
+}
